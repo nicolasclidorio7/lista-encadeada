@@ -13,4 +13,4 @@ Um projeto simples e visual desenvolvido com **HTML, CSS e JavaScript puro** par
   - `insertAtEnd(value)` — Percorre até o último nó e insere no fim (`O(n)`).
   - `removeFromStart()` — Remove o nó atual do `head` (`O(1)`).
   - `removeFromEnd()` — Remove o último nó da lista (`O(n)`).
-  - `search(value)` — Percorre os ponteiros `next` buscando um valor.
+  - `search(value)` — Percorre os ponteiros `next` buscando um valor
