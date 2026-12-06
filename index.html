@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista Encadeada Interativa - JS & HTML</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Lista Simplesmente Encadeada</h1>
+            <p>Visualização prática de Estruturas de Dados Ligadas em JavaScript</p>
+        </header>
+
+        <section class="controls">
+            <div class="input-group">
+                <input type="text" id="nodeValue" placeholder="Digite um valor (ex: 10, A, Nó)..." maxlength="15">
+                <button id="btnAddStart" class="btn primary">Inserir no Início</button>
+                <button id="btnAddEnd" class="btn primary">Inserir no Fim</button>
+            </div>
+            <div class="action-group">
+                <button id="btnRemoveStart" class="btn danger">Remover do Início</button>
+                <button id="btnRemoveEnd" class="btn danger">Remover do Fim</button>
+                <button id="btnSearch" class="btn secondary">Buscar Valor</button>
+                <button id="btnClear" class="btn outline">Limpar Lista</button>
+            </div>
+        </section>
+
+        <div id="statusMessage" class="status">Pronto! Adicione um nó para começar.</div>
+
+        <section class="visualization-area">
+            <div class="info-bar">
+                <span><strong>Tamanho:</strong> <span id="listSize">0</span></span>
+                <span><strong>Head (Cabeça):</strong> <span id="headValue">null</span></span>
+            </div>
+            <div id="linkedListContainer" class="list-container">
+                <div class="null-node">NULL</div>
+            </div>
+        </section>
+
+        <section class="explanation">
+            <h3>Como funciona?</h3>
+            <p>Cada <strong>Nó (Node)</strong> armazena dois elementos: o <code>valor</code> (dado) e um ponteiro <code>next</code> (próximo), que guarda a referência para o próximo nó da memória. O último nó sempre aponta para <code>NULL</code>.</p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
